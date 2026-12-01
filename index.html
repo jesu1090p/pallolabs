@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PalloLabs - Developer Account</title>
-    <meta name="description" content="Pallo Labs - Independent Developer. Creator of QuotePost, Quanto, and CanadáGo.">
+    <meta name="description" content="Pallo Labs - Independent Developer. Creator of QuotePost, Quanto, CanadáGo, and Casa de Revelación.">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -146,6 +146,37 @@
                     <div class="app-action">
                         <button class="btn btn-primary" onclick="openModal('canadaGoModal')">Learn more</button>
                         <a href="https://canadago.co/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+                            <svg class="external-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <line x1="10" y1="14" x2="21" y2="3"></line>
+                            </svg>
+                            Visit site
+                        </a>
+                    </div>
+                </div>
+
+                <div class="app-card">
+                    <div class="app-icon icon-surface-navy casa-revelacion-icon">
+                        <img src="images/apps/casa-de-revelacion/icons/casa_icon.png" alt="Casa de Revelación Icon" class="app-img">
+                    </div>
+                    <div class="app-info">
+                        <div class="app-header-row">
+                            <h3>Casa de Revelación</h3>
+                            <span class="app-type-badge">Web Platform</span>
+                        </div>
+                        <p class="app-desc">Digital home for Iglesia Cristiana Casa de Revelación featuring live worship
+                            services, an integrated online Bible with daily verses, ministry portals, prayer requests,
+                            and a community talent directory.</p>
+                        <div class="app-features">
+                            <span class="feature-tag">Community</span>
+                            <span class="feature-tag">Online Bible</span>
+                            <span class="feature-tag">Ministries</span>
+                        </div>
+                    </div>
+                    <div class="app-action">
+                        <button class="btn btn-primary" onclick="openModal('casaRevelacionModal')">Learn more</button>
+                        <a href="https://casa-de-revelacion.vercel.app/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
                             <svg class="external-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
                                 <polyline points="15 3 21 3 21 9"></polyline>
@@ -309,6 +340,50 @@
                         <line x1="10" y1="14" x2="21" y2="3"></line>
                     </svg>
                     Visit canadago.co
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div id="casaRevelacionModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('casaRevelacionModal')">&times;</span>
+            <div class="modal-header">
+                <h2>Casa de Revelación</h2>
+                <img src="images/apps/casa-de-revelacion/icons/casa_icon.png" alt="Casa de Revelación Icon" class="modal-app-icon icon-surface-navy">
+            </div>
+            <img src="images/apps/casa-de-revelacion/hero.webp" alt="Iglesia Casa de Revelación Worship Service" class="modal-hero-img">
+            <p class="modal-desc" style="margin-bottom: 12px;">Modern web platform built for Iglesia Cristiana Casa de
+                Revelación to connect the congregation online—bringing together worship services, Bible reading tools,
+                ministry portals, and community care in one welcoming space.</p>
+
+            <div class="modal-highlights">
+                <div class="modal-highlight-item">
+                    <h4>Services &amp; Sermons</h4>
+                    <p>Watch live transmissions, catch up on recent services, and revisit biblical teachings anytime.</p>
+                </div>
+                <div class="modal-highlight-item">
+                    <h4>Online Bible &amp; Daily Verse</h4>
+                    <p>Read Scripture across evangelical versions with a featured daily verse (RVR1960) and chapter viewer.</p>
+                </div>
+                <div class="modal-highlight-item">
+                    <h4>Ministries &amp; Mission</h4>
+                    <p>Explore Pastoral, Intercession, Worship, Teaching, Ushers, and Consolidation ministries alongside the Statement of Faith.</p>
+                </div>
+                <div class="modal-highlight-item">
+                    <h4>Community &amp; Talent Network</h4>
+                    <p>Request prayer or counseling, check schedules and offerings, and connect via the congregation's professional directory.</p>
+                </div>
+            </div>
+
+            <div class="modal-footer" style="display: flex; justify-content: flex-end; margin-top: 24px;">
+                <a href="https://casa-de-revelacion.vercel.app/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                    <svg class="external-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                    Visit Casa de Revelación
                 </a>
             </div>
         </div>

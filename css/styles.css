@@ -546,9 +546,16 @@ html {
     border: 1px solid var(--border-color);
 }
 
-.icon-surface .app-img {
+.icon-surface .app-img,
+.icon-surface-navy .app-img {
     object-fit: contain;
     border-radius: 12px;
+}
+
+.icon-surface-navy {
+    background: linear-gradient(135deg, #02060F 0%, #011441 55%, #0061B6 100%);
+    padding: 14px;
+    border: 1px solid rgba(0, 194, 215, 0.25);
 }
 
 .playstore-icon {
@@ -656,7 +663,8 @@ html {
     border-radius: 12px;
 }
 
-.modal-app-icon.icon-surface {
+.modal-app-icon.icon-surface,
+.modal-app-icon.icon-surface-navy {
     padding: 6px;
     object-fit: contain;
 }
