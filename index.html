@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PalloLabs - Developer Account</title>
-    <meta name="description" content="Pallo Labs - Independent App Developer. Creator of QuotePost.">
+    <meta name="description" content="Pallo Labs - Independent Developer. Creator of QuotePost, Quanto, and CanadáGo.">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,7 +25,7 @@
                 <a style="text-decoration: none; color: inherit;" href="index.html"><span class="logo-accent">&lt;/&gt;</span> PalloLabs</a>
             </div>
             <nav class="nav-links">
-                <a href="#apps">Apps</a>
+                <a href="#apps">Projects</a>
                 <a href="contact.html">Contact</a>
                 <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
                     <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
@@ -56,38 +56,104 @@
             <div class="hero-content">
                 <div class="badge">Independent Developer</div>
                 <h1>Crafting digital <br> <span class="highlight">experiences</span></h1>
-                <p>Welcome to Pallo Labs. I build simple, effective apps designed to help you create, share, and manage
-                    your digital life with style.</p>
+                <p>Welcome to Pallo Labs. I build simple, effective apps and web platforms designed to help you create,
+                    manage, and navigate your digital life with style.</p>
                 <div class="cta-group">
-                    <a href="#apps" class="btn btn-primary">View Apps</a>
+                    <a href="#apps" class="btn btn-primary">View Projects</a>
                     <a href="contact.html" class="btn btn-secondary">Get in Touch</a>
                 </div>
             </div>
         </section>
 
         <section id="apps" class="apps-section container">
-            <h2 class="section-title">Featured Apps</h2>
+            <h2 class="section-title">Featured Projects</h2>
 
-            <div class="app-card">
-                <div class="app-icon quote-post-icon">
-                    <img src="images/apps/quotepost/icons/QuotePost_icon.png" alt="QuotePost Icon" class="app-img">
-                </div>
-                <div class="app-info">
-                    <h3>QuotePost</h3>
-                    <p class="app-desc">Create beautiful quote images in seconds. Perfect for saving your favorite
-                        phrases or posting directly to social media with sleek, customizable designs.</p>
-                    <div class="app-features">
-                        <span class="feature-tag">Social Media</span>
-                        <span class="feature-tag">Design Tool</span>
-                        <span class="feature-tag">Productivity</span>
+            <div class="projects-list">
+                <div class="app-card">
+                    <div class="app-icon quote-post-icon">
+                        <img src="images/apps/quotepost/icons/QuotePost_icon.png" alt="QuotePost Icon" class="app-img">
+                    </div>
+                    <div class="app-info">
+                        <div class="app-header-row">
+                            <h3>QuotePost</h3>
+                            <span class="app-type-badge">Android App</span>
+                        </div>
+                        <p class="app-desc">Create beautiful quote images in seconds. Perfect for saving your favorite
+                            phrases or posting directly to social media with sleek, customizable designs.</p>
+                        <div class="app-features">
+                            <span class="feature-tag">Social Media</span>
+                            <span class="feature-tag">Design Tool</span>
+                            <span class="feature-tag">Productivity</span>
+                        </div>
+                    </div>
+                    <div class="app-action">
+                        <button class="btn btn-primary" onclick="openModal('quotePostModal')">Learn more</button>
+                        <a href="https://play.google.com/store/apps/details?id=com.quotepost.app" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+                            <img src="images/misc/playstore.png" alt="Google Play Store" class="playstore-icon">
+                            Free download
+                        </a>
                     </div>
                 </div>
-                <div class="app-action">
-                    <button class="btn btn-primary" onclick="openModal('quotePostModal')">Learn more</button>
-                    <a href="https://play.google.com/store/apps/details?id=com.quotepost.app" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
-                        <img src="images/misc/playstore.png" alt="Google Play Store" class="playstore-icon">
-                        Free download
-                    </a>
+
+                <div class="app-card">
+                    <div class="app-icon icon-surface quanto-icon">
+                        <img src="images/apps/quanto/icons/quanto_icon.png" alt="Quanto Icon" class="app-img">
+                    </div>
+                    <div class="app-info">
+                        <div class="app-header-row">
+                            <h3>Quanto</h3>
+                            <span class="app-type-badge">Web App</span>
+                        </div>
+                        <p class="app-desc">Modern personal and family finance app with double-entry accounting, savings
+                            pockets, credit card and loan tracking, financial calculators, and offline-first cloud sync.</p>
+                        <div class="app-features">
+                            <span class="feature-tag">Personal Finance</span>
+                            <span class="feature-tag">Offline-First</span>
+                            <span class="feature-tag">Calculators</span>
+                        </div>
+                    </div>
+                    <div class="app-action">
+                        <button class="btn btn-primary" onclick="openModal('quantoModal')">Learn more</button>
+                        <a href="https://quantoes.co/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+                            <svg class="external-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <line x1="10" y1="14" x2="21" y2="3"></line>
+                            </svg>
+                            Visit site
+                        </a>
+                    </div>
+                </div>
+
+                <div class="app-card">
+                    <div class="app-icon canadago-icon">
+                        <img src="images/apps/canadago/icons/canadago_icon.jpg" alt="CanadáGo Icon" class="app-img">
+                    </div>
+                    <div class="app-info">
+                        <div class="app-header-row">
+                            <h3>CanadáGo</h3>
+                            <span class="app-type-badge">Web Platform</span>
+                        </div>
+                        <p class="app-desc">Step-by-step Canadian immigration guide tailored for Colombians. Explore
+                            official IRCC pathways, simulate your Express Entry CRS score, compare provinces, and stay
+                            up to date with immigration news.</p>
+                        <div class="app-features">
+                            <span class="feature-tag">Immigration Guide</span>
+                            <span class="feature-tag">CRS Calculator</span>
+                            <span class="feature-tag">IRCC</span>
+                        </div>
+                    </div>
+                    <div class="app-action">
+                        <button class="btn btn-primary" onclick="openModal('canadaGoModal')">Learn more</button>
+                        <a href="https://canadago.co/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+                            <svg class="external-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <line x1="10" y1="14" x2="21" y2="3"></line>
+                            </svg>
+                            Visit site
+                        </a>
+                    </div>
                 </div>
             </div>
         </section>
@@ -136,13 +202,13 @@
                 bloggers, and anyone who wants to share inspiring quotes with their audience.</p>
             
             <div class="modal-screenshots">
-                <img src="images/apps/quotepost/screenshots/1.jpg" alt="Screenshot 1" onclick="openGallery(0)">
-                <img src="images/apps/quotepost/screenshots/2.jpg" alt="Screenshot 2" onclick="openGallery(1)">
-                <img src="images/apps/quotepost/screenshots/3.jpg" alt="Screenshot 3" onclick="openGallery(2)">
-                <img src="images/apps/quotepost/screenshots/4.jpg" alt="Screenshot 4" onclick="openGallery(3)">
-                <img src="images/apps/quotepost/screenshots/5.jpg" alt="Screenshot 5" onclick="openGallery(4)">
-                <img src="images/apps/quotepost/screenshots/6.jpg" alt="Screenshot 6" onclick="openGallery(5)">
-                <img src="images/apps/quotepost/screenshots/7.png" alt="Screenshot 7" onclick="openGallery(6)">
+                <img src="images/apps/quotepost/screenshots/1.jpg" alt="QuotePost Screenshot 1" onclick="openGallery('quotepost', 0)">
+                <img src="images/apps/quotepost/screenshots/2.jpg" alt="QuotePost Screenshot 2" onclick="openGallery('quotepost', 1)">
+                <img src="images/apps/quotepost/screenshots/3.jpg" alt="QuotePost Screenshot 3" onclick="openGallery('quotepost', 2)">
+                <img src="images/apps/quotepost/screenshots/4.jpg" alt="QuotePost Screenshot 4" onclick="openGallery('quotepost', 3)">
+                <img src="images/apps/quotepost/screenshots/5.jpg" alt="QuotePost Screenshot 5" onclick="openGallery('quotepost', 4)">
+                <img src="images/apps/quotepost/screenshots/6.jpg" alt="QuotePost Screenshot 6" onclick="openGallery('quotepost', 5)">
+                <img src="images/apps/quotepost/screenshots/7.png" alt="QuotePost Screenshot 7" onclick="openGallery('quotepost', 6)">
             </div>
             <div class="modal-footer" style="display: flex; justify-content: flex-end; margin-top: 24px;">
                 <a href="https://play.google.com/store/apps/details?id=com.quotepost.app" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
@@ -153,18 +219,118 @@
         </div>
     </div>
 
+    <div id="quantoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('quantoModal')">&times;</span>
+            <div class="modal-header">
+                <h2>Quanto</h2>
+                <img src="images/apps/quanto/icons/quanto_icon.png" alt="Quanto Icon" class="modal-app-icon icon-surface">
+            </div>
+            <p class="modal-desc" style="margin-bottom: 12px;">Understand where your money goes with total clarity.
+                Quanto brings together daily expenses, bank accounts, digital wallets, savings pockets, credit cards,
+                and loans using double-entry accounting so your balances always match reality—online or offline.</p>
+
+            <div class="modal-highlights">
+                <div class="modal-highlight-item">
+                    <h4>Double-Entry Accounting</h4>
+                    <p>Separates real expenses from internal transfers, advances, and credit payments without duplicating totals.</p>
+                </div>
+                <div class="modal-highlight-item">
+                    <h4>Complete Net Worth View</h4>
+                    <p>Track banks, wallets, cash, savings pockets, credit limits, installments, and loans in one dashboard.</p>
+                </div>
+                <div class="modal-highlight-item">
+                    <h4>Free Financial Calculators</h4>
+                    <p>Simulate loan amortization and compound-interest investments with charts and Excel export.</p>
+                </div>
+                <div class="modal-highlight-item">
+                    <h4>Offline-First &amp; Private</h4>
+                    <p>Log expenses anywhere without internet and sync seamlessly to the cloud with Excel &amp; PDF exports.</p>
+                </div>
+            </div>
+
+            <div class="modal-screenshots web-screenshots">
+                <img src="images/apps/quanto/screenshots/1.png" alt="Quanto Financial Summary" onclick="openGallery('quanto', 0)">
+                <img src="images/apps/quanto/screenshots/2.png" alt="Quanto Accounts & Net Worth" onclick="openGallery('quanto', 1)">
+                <img src="images/apps/quanto/screenshots/3.png" alt="Quanto New Expense Flow" onclick="openGallery('quanto', 2)">
+                <img src="images/apps/quanto/screenshots/4.png" alt="Quanto Expense History & Filters" onclick="openGallery('quanto', 3)">
+                <img src="images/apps/quanto/screenshots/5.png" alt="Quanto Credit Calculator" onclick="openGallery('quanto', 4)">
+                <img src="images/apps/quanto/screenshots/6.png" alt="Quanto Investment Calculator" onclick="openGallery('quanto', 5)">
+            </div>
+            <div class="modal-footer" style="display: flex; justify-content: flex-end; margin-top: 24px;">
+                <a href="https://quantoes.co/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                    <svg class="external-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                    Visit quantoes.co
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div id="canadaGoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('canadaGoModal')">&times;</span>
+            <div class="modal-header">
+                <h2>CanadáGo</h2>
+                <img src="images/apps/canadago/icons/canadago_icon.jpg" alt="CanadáGo Icon" class="modal-app-icon">
+            </div>
+            <img src="images/apps/canadago/hero.png" alt="CanadáGo Hero Banner" class="modal-hero-img">
+            <p class="modal-desc" style="margin-bottom: 12px;">A structured, independent immigration guide built for
+                Colombians planning to study, work, visit, or move permanently to Canada. Translates and simplifies
+                official IRCC programs with practical tools adapted to the Colombian context.</p>
+
+            <div class="modal-highlights">
+                <div class="modal-highlight-item">
+                    <h4>Real-Time CRS Calculator</h4>
+                    <p>Estimate your Express Entry Comprehensive Ranking System score and explore ways to improve it.</p>
+                </div>
+                <div class="modal-highlight-item">
+                    <h4>Step-by-Step Pathways</h4>
+                    <p>Clear guides for Express Entry, Provincial Nominees, Study Permits (PGWP), Work Permits (LMIA), and Visitor Visas.</p>
+                </div>
+                <div class="modal-highlight-item">
+                    <h4>Provinces &amp; Cost of Living</h4>
+                    <p>Compare Canadian provinces, climate adaptation tips, and budgets tailored for newcomers from Colombia.</p>
+                </div>
+                <div class="modal-highlight-item">
+                    <h4>Checklists, Dictionary &amp; News</h4>
+                    <p>Document checklists, an immigration glossary, FAQs, and timely IRCC policy updates.</p>
+                </div>
+            </div>
+
+            <div class="modal-footer" style="display: flex; justify-content: flex-end; margin-top: 24px;">
+                <a href="https://canadago.co/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                    <svg class="external-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                    Visit canadago.co
+                </a>
+            </div>
+        </div>
+    </div>
+
     <!-- Gallery Modal -->
     <div id="galleryModal" class="modal">
         <div class="gallery-content">
             <span class="close-btn" onclick="closeModal('galleryModal')" style="color: white; right: 20px; top: 20px; z-index: 1001;">&times;</span>
-            <button class="nav-btn prev" onclick="changeImage(-1)">&#10094;</button>
+            <button class="nav-btn prev" onclick="changeImage(-1)" aria-label="Previous screenshot">&#10094;</button>
             <img id="galleryImage" src="" alt="Screenshot" class="gallery-img">
-            <button class="nav-btn next" onclick="changeImage(1)">&#10095;</button>
+            <button class="nav-btn next" onclick="changeImage(1)" aria-label="Next screenshot">&#10095;</button>
             
             <div class="gallery-footer">
-                <a href="https://play.google.com/store/apps/details?id=com.quotepost.app" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
-                    <img src="images/misc/playstore.png" alt="Google Play Store" class="playstore-icon">
-                    Download
+                <a id="galleryCta" href="https://play.google.com/store/apps/details?id=com.quotepost.app" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                    <img id="galleryPlayIcon" src="images/misc/playstore.png" alt="Google Play Store" class="playstore-icon">
+                    <svg id="galleryExternalIcon" class="external-icon" style="display: none;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                    <span id="galleryCtaLabel">Download</span>
                 </a>
             </div>
         </div>
@@ -191,37 +357,86 @@
             }
         }
 
-        const screenshots = [
-            "images/apps/quotepost/screenshots/1.jpg",
-            "images/apps/quotepost/screenshots/2.jpg",
-            "images/apps/quotepost/screenshots/3.jpg",
-            "images/apps/quotepost/screenshots/4.jpg",
-            "images/apps/quotepost/screenshots/5.jpg",
-            "images/apps/quotepost/screenshots/6.jpg",
-            "images/apps/quotepost/screenshots/7.png"
-        ];
+        const galleries = {
+            quotepost: {
+                images: [
+                    "images/apps/quotepost/screenshots/1.jpg",
+                    "images/apps/quotepost/screenshots/2.jpg",
+                    "images/apps/quotepost/screenshots/3.jpg",
+                    "images/apps/quotepost/screenshots/4.jpg",
+                    "images/apps/quotepost/screenshots/5.jpg",
+                    "images/apps/quotepost/screenshots/6.jpg",
+                    "images/apps/quotepost/screenshots/7.png"
+                ],
+                ctaUrl: "https://play.google.com/store/apps/details?id=com.quotepost.app",
+                ctaLabel: "Download",
+                isExternal: false
+            },
+            quanto: {
+                images: [
+                    "images/apps/quanto/screenshots/1.png",
+                    "images/apps/quanto/screenshots/2.png",
+                    "images/apps/quanto/screenshots/3.png",
+                    "images/apps/quanto/screenshots/4.png",
+                    "images/apps/quanto/screenshots/5.png",
+                    "images/apps/quanto/screenshots/6.png"
+                ],
+                ctaUrl: "https://quantoes.co/",
+                ctaLabel: "Visit quantoes.co",
+                isExternal: true
+            }
+        };
+
+        let activeGalleryKey = 'quotepost';
         let currentImageIndex = 0;
 
-        function openGallery(index) {
+        function openGallery(galleryKey, index) {
+            activeGalleryKey = galleryKey;
             currentImageIndex = index;
-            updateGalleryImage();
+            updateGalleryView();
             openModal('galleryModal');
         }
 
-        function updateGalleryImage() {
+        function updateGalleryView() {
+            const gallery = galleries[activeGalleryKey];
             const img = document.getElementById('galleryImage');
-            img.src = screenshots[currentImageIndex];
+            const cta = document.getElementById('galleryCta');
+            const ctaLabel = document.getElementById('galleryCtaLabel');
+            const playIcon = document.getElementById('galleryPlayIcon');
+            const externalIcon = document.getElementById('galleryExternalIcon');
+
+            img.src = gallery.images[currentImageIndex];
+            cta.href = gallery.ctaUrl;
+            ctaLabel.textContent = gallery.ctaLabel;
+            playIcon.style.display = gallery.isExternal ? 'none' : 'inline-block';
+            externalIcon.style.display = gallery.isExternal ? 'inline-block' : 'none';
         }
 
         function changeImage(direction) {
-            currentImageIndex += direction;
-            if (currentImageIndex >= screenshots.length) {
-                currentImageIndex = 0;
-            } else if (currentImageIndex < 0) {
-                currentImageIndex = screenshots.length - 1;
-            }
-            updateGalleryImage();
+            const images = galleries[activeGalleryKey].images;
+            currentImageIndex = (currentImageIndex + direction + images.length) % images.length;
+            updateGalleryView();
         }
+
+        document.addEventListener('keydown', function (event) {
+            const galleryModal = document.getElementById('galleryModal');
+            if (galleryModal.classList.contains('show')) {
+                if (event.key === 'Escape') {
+                    closeModal('galleryModal');
+                } else if (event.key === 'ArrowLeft') {
+                    changeImage(-1);
+                } else if (event.key === 'ArrowRight') {
+                    changeImage(1);
+                }
+                return;
+            }
+            if (event.key === 'Escape') {
+                const openModals = document.querySelectorAll('.modal.show');
+                if (openModals.length > 0) {
+                    closeModal(openModals[openModals.length - 1].id);
+                }
+            }
+        });
     </script>
 </body>
 

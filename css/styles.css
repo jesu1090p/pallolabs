@@ -278,6 +278,14 @@ html {
     text-align: center;
 }
 
+.projects-list {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
 .app-card {
     background: var(--surface-color);
     border: 1px solid var(--border-color);
@@ -287,8 +295,8 @@ html {
     flex-direction: column;
     gap: 32px;
     box-shadow: var(--shadow-md);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    max-width: 800px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    width: 100%;
     margin: 0 auto;
 }
 
@@ -323,10 +331,37 @@ html {
     flex: 1;
 }
 
+.app-header-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
 .app-info h3 {
     font-size: 1.5rem;
     font-weight: 800;
-    margin-bottom: 8px;
+    margin-bottom: 0;
+}
+
+.app-type-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 10px;
+    border-radius: 100px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    background: rgba(14, 165, 233, 0.12);
+    color: #0284c7;
+    border: 1px solid rgba(14, 165, 233, 0.22);
+}
+
+[data-theme="dark"] .app-type-badge {
+    background: rgba(56, 189, 248, 0.14);
+    color: var(--accent);
+    border-color: rgba(56, 189, 248, 0.28);
 }
 
 .app-desc {
@@ -505,10 +540,27 @@ html {
     border-radius: 24px;
 }
 
+.icon-surface {
+    background: #ffffff;
+    padding: 14px;
+    border: 1px solid var(--border-color);
+}
+
+.icon-surface .app-img {
+    object-fit: contain;
+    border-radius: 12px;
+}
+
 .playstore-icon {
     width: 20px;
     height: 20px;
     object-fit: contain;
+}
+
+.external-icon {
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
 }
 
 .app-action {
@@ -599,7 +651,48 @@ html {
 
 .modal-app-icon {
     width: 60px;
+    height: 60px;
+    object-fit: cover;
     border-radius: 12px;
+}
+
+.modal-app-icon.icon-surface {
+    padding: 6px;
+    object-fit: contain;
+}
+
+.modal-highlights {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin: 20px 0 24px;
+}
+
+@media (min-width: 640px) {
+    .modal-highlights {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.modal-highlight-item {
+    background: var(--bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 14px 16px;
+}
+
+.modal-highlight-item h4 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+}
+
+.modal-highlight-item p {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+    margin: 0;
 }
 
 .modal-desc {
@@ -650,6 +743,12 @@ html {
 
 .modal-screenshots img:hover {
     transform: scale(1.05);
+}
+
+.modal-screenshots.web-screenshots img {
+    height: 240px;
+    border: 1px solid var(--border-color);
+    background: #ffffff;
 }
 
 /* Gallery Modal specific styles */
